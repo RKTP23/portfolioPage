@@ -1,8 +1,8 @@
-# Tarun P Portfolio Context
+# Tarun Pokala Portfolio Context
 
 ## Identity Summary
 
-- Name: Tarun P
+- Name: Tarun Pokala
 - Location: Hyderabad, India
 - Role: Salesforce + Full-Stack Developer
 - Personality summary: Tech-forward developer who uses AI to accelerate app development, researches thoroughly before building, and enjoys self-hosting personal projects on a laptop-first setup.
@@ -33,7 +33,7 @@ The implementation also includes two adjacent capability labels for richer prese
 - Platform Configuration
 - Relational Data Modeling
 
-All skill data lives in [`src/data/skills.js`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/data/skills.js).
+All skill data lives in `src/data/skills.js`.
 
 ## Project Details
 
@@ -72,7 +72,7 @@ All skill data lives in [`src/data/skills.js`](/Users/tarunpokala/Doc Local/Dev/
 - Key angle: Demonstrates both Salesforce admin and development fluency
 - Narrative intent on site: Shows platform-native delivery and end-to-end configuration skills
 
-All project data lives in [`src/data/projects.js`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/data/projects.js).
+All project data lives in `src/data/projects.js`.
 
 ## Design Decisions
 
@@ -95,27 +95,27 @@ All project data lives in [`src/data/projects.js`](/Users/tarunpokala/Doc Local/
   - Hover lift for skill cards
   - Hover glow/lift for project cards
 
-All global theme variables and layout tokens are in [`src/styles/globals.css`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/styles/globals.css).
+All global theme variables and layout tokens are in `src/styles/globals.css`.
 
 ## Component Map
 
-- [`src/components/Layout/Navbar.jsx`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/components/Layout/Navbar.jsx)
+- `src/components/Layout/Navbar.jsx`
   - Sticky nav with brandmark and route/hash navigation
-- [`src/components/Hero/Hero.jsx`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/components/Hero/Hero.jsx)
+- `src/components/Hero/Hero.jsx`
   - Hero landing section using `siteContent.js`
-- [`src/components/About/About.jsx`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/components/About/About.jsx)
+- `src/components/About/About.jsx`
   - About section with biography paragraphs and structured callouts
-- [`src/components/Skills/Skills.jsx`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/components/Skills/Skills.jsx)
+- `src/components/Skills/Skills.jsx`
   - Skills section that maps over `skills.js`
-- [`src/components/Skills/SkillCard.jsx`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/components/Skills/SkillCard.jsx)
+- `src/components/Skills/SkillCard.jsx`
   - Individual animated skill tile
-- [`src/components/Projects/Projects.jsx`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/components/Projects/Projects.jsx)
+- `src/components/Projects/Projects.jsx`
   - Project listing section, supports `highlight` and `full` variants
-- [`src/components/Projects/ProjectCard.jsx`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/components/Projects/ProjectCard.jsx)
+- `src/components/Projects/ProjectCard.jsx`
   - Individual project card with status, hosting, stack, and highlight list
-- [`src/components/Contact/Contact.jsx`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/components/Contact/Contact.jsx)
+- `src/components/Contact/Contact.jsx`
   - Contact section using `siteContent.js`
-- [`src/components/Layout/Footer.jsx`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/components/Layout/Footer.jsx)
+- `src/components/Layout/Footer.jsx`
   - Minimal footer with identity and GitHub link
 
 ## Data Contract
@@ -177,28 +177,28 @@ Future AI agents should update copy here instead of hardcoding text inside compo
 
 ### Update Bio
 
-Edit the `aboutContent` object in [`src/data/siteContent.js`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/data/siteContent.js).
+Edit the `aboutContent` object in `src/data/siteContent.js`.
 
 ### Update Contact Details
 
-Edit the `contactContent` object in [`src/data/siteContent.js`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/data/siteContent.js). Replace the GitHub placeholder URL and demo email before publishing.
+Edit the `contactContent` object in `src/data/siteContent.js`.
 
 ### Add A New Section
 
 1. Create a new component under `src/components/<SectionName>/`
 2. Add any new copy or list content to a file in `src/data/`
-3. Import the component into [`src/App.jsx`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/App.jsx)
+3. Import the component into `src/App.jsx`
 4. Insert the new section in the desired route composition
-5. Add any new visual tokens or styles to [`src/styles/globals.css`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/styles/globals.css)
+5. Add any new visual tokens or styles to `src/styles/globals.css`
 
 ### Change Color Or Font System
 
-- Update CSS variables and Google Font import in [`src/styles/globals.css`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/styles/globals.css)
+- Update CSS variables and Google Font import in `src/styles/globals.css`
 - If heading/body roles change, keep the distinction clear across `h1`, `h2`, navigation, and utility labels
 
 ### Add More Routes
 
-- Extend the `Routes` tree in [`src/App.jsx`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/App.jsx)
+- Extend the `Routes` tree in `src/App.jsx`
 - Prefer reusing existing section components and shared data contracts
 
 ## Implementation Notes
@@ -206,5 +206,5 @@ Edit the `contactContent` object in [`src/data/siteContent.js`](/Users/tarunpoka
 - The site uses custom CSS only; there is no UI component framework
 - Framer Motion handles entrance and hover animation
 - React Router powers navigation
-- The current README screenshot is intentionally a placeholder path; replace with a real image once one is captured
+- The public site intentionally omits email and currently exposes GitHub plus plain-text identity/contact location only
 - If the site is deployed to a non-root path, configure Vite `base` accordingly

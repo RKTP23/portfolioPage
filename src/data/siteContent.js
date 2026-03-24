@@ -1,5 +1,5 @@
 export const siteMeta = {
-  name: 'Tarun P',
+  name: 'Tarun Pokala',
   role: 'Salesforce + Full-Stack Developer',
   location: 'Hyderabad, India',
   tagline: 'Shipping practical software with backend depth, AI-assisted velocity, and self-hosted curiosity.',
@@ -55,8 +55,8 @@ export const contactContent = {
     'Tarun is based in Hyderabad and enjoys projects that combine platform knowledge, backend systems, and AI-informed product delivery.',
   github: {
     label: 'GitHub',
-    href: 'https://github.com/your-github-handle',
+    href: 'https://github.com/RKTP23',
   },
-  email: 'tarun@example.com',
+  linkedinLabel: 'Tarun Pokala',
   location: 'Hyderabad, India',
 };

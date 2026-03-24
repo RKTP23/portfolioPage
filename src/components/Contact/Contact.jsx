@@ -23,7 +23,7 @@ function Contact() {
           <a href={contactContent.github.href} target="_blank" rel="noreferrer">
             {contactContent.github.label}
           </a>
-          <a href={`mailto:${contactContent.email}`}>{contactContent.email}</a>
+          <span>{contactContent.linkedinLabel}</span>
           <span>{contactContent.location}</span>
         </div>
       </div>

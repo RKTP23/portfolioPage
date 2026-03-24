@@ -95,8 +95,35 @@ img {
 
 .brandmark {
   display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.brandmark__monogram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.9rem;
+  height: 2.9rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(89, 208, 255, 0.18), rgba(89, 208, 255, 0.04));
+  color: var(--text);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.brandmark__monogram--footer {
+  width: 2.4rem;
+  height: 2.4rem;
+  font-size: 0.8rem;
+}
+
+.brandmark__name-wrap {
+  display: flex;
   flex-direction: column;
-  gap: 2px;
 }
 
 .brandmark__name,
@@ -655,6 +682,12 @@ main {
   color: var(--accent-strong);
 }
 
+.site-footer__identity {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
 .subpage-hero {
   padding-top: 40px;
 }
@@ -705,6 +738,10 @@ main {
   .contact-grid,
   .site-footer {
     flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .brandmark {
     align-items: flex-start;
   }
 

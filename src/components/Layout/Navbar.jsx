@@ -13,8 +13,13 @@ function Navbar({ links }) {
       transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
     >
       <Link className="brandmark" to="/">
-        <span className="brandmark__name">{siteMeta.name}</span>
-        <span className="brandmark__role">{siteMeta.role}</span>
+        <span className="brandmark__monogram" aria-hidden="true">
+          TP
+        </span>
+        <span className="brandmark__name-wrap">
+          <span className="brandmark__name">{siteMeta.name}</span>
+          <span className="brandmark__role">{siteMeta.role}</span>
+        </span>
       </Link>
 
       <nav className="site-nav" aria-label="Primary">

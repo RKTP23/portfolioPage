@@ -1,8 +1,6 @@
-# Tarun P Portfolio
+# Tarun Pokala Portfolio
 
-![Portfolio screenshot placeholder](./docs/screenshot-placeholder.png)
-
-A production-ready React portfolio website for Tarun P, a Hyderabad-based Salesforce and full-stack developer. The site presents his identity, engineering strengths, core skill set, and three featured projects in a data-driven structure that is easy to extend over time.
+A production-ready React portfolio website for Tarun Pokala, a Hyderabad-based Salesforce and full-stack developer. The site presents his identity, engineering strengths, core skill set, and three featured projects in a data-driven structure that is easy to extend over time.
 
 ## About
 
@@ -63,7 +61,7 @@ The local dev server will print a URL, usually `http://localhost:5173`.
 
 ## How To Add A New Skill
 
-Edit [`src/data/skills.js`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/data/skills.js) and append a new object using the existing shape:
+Edit `src/data/skills.js` and append a new object using the existing shape:
 
 ```js
 { label: 'New Skill', Icon: SomeReactIcon, tone: 'cyan' }
@@ -73,7 +71,7 @@ If the icon is new, add its import at the top of the file.
 
 ## How To Add A New Project
 
-Edit [`src/data/projects.js`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/data/projects.js) and append a new object with:
+Edit `src/data/projects.js` and append a new object with:
 
 - `title`
 - `slug`
@@ -87,9 +85,13 @@ Edit [`src/data/projects.js`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/sr
 
 The project cards render automatically from this array.
 
+## Traffic Notes
+
+This repo intentionally ships without analytics code. If you want to track page visits later while self-hosting, review `ANALYTICS.md` for privacy-conscious options and the event data worth collecting.
+
 ## Deployment Notes
 
 - `npm run build` outputs the production bundle to `dist/`
 - This is a static Vite app and can be deployed to Netlify, Vercel, GitHub Pages, Cloudflare Pages, or any self-hosted static server
-- If deployed under a subpath, update the Vite `base` option in [`vite.config.js`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/vite.config.js)
-- Replace the GitHub placeholder URL and email in [`src/data/siteContent.js`](/Users/tarunpokala/Doc Local/Dev/Portfolio Site/src/data/siteContent.js) before public launch
+- If deployed under a subpath, update the Vite `base` option in `vite.config.js`
+- The current setup uses the public GitHub profile URL and intentionally omits email display
