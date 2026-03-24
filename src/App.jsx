@@ -36,10 +36,10 @@ function ProjectsPage() {
     <>
       <section className="subpage-hero section-shell">
         <div className="section-label">Selected work</div>
-        <h1>Projects that blend Salesforce rigor, backend depth, and AI-led product thinking.</h1>
+        <h1>Projects shaped by Salesforce rigor, backend depth, and AI-led product thinking.</h1>
         <p>
-          From self-hosted mobile apps to platform-native Salesforce builds, each project reflects
-          end-to-end ownership with practical engineering choices.
+          From self-hosted mobile apps to platform-native Salesforce builds, the work is centered on
+          practical engineering choices and end-to-end ownership.
         </p>
       </section>
       <Projects variant="full" />

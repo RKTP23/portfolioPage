@@ -4,9 +4,9 @@ export const projects = [
     slug: 'mobile-budget-tracker',
     status: 'Completed',
     description:
-      'A personal finance mobile app that tracks income, expenses, and overall spending habits through a custom full-stack architecture.',
+      'A personal finance mobile app for tracking income, expenses, and overall spending habits through a custom full-stack architecture.',
     details:
-      'The frontend was built in React Native with AI-assisted acceleration, while Tarun independently designed and implemented the Spring Boot backend and integrated the relational database layer.',
+      'Built with a React Native frontend, a Spring Boot backend, and an integrated relational database layer, with full ownership across the stack from architecture to hosting.',
     stack: ['React Native', 'Spring Boot', 'Relational DB', 'REST APIs', 'AI-assisted development'],
     hosting: 'Self-hosted on personal laptop',
     selfHosted: true,
@@ -17,9 +17,9 @@ export const projects = [
     slug: 'calorie-tracker-app',
     status: 'WIP',
     description:
-      'A mobile calorie tracking app designed to recognize food and provide smarter suggestions through a locally running LLM workflow.',
+      'A mobile calorie tracking app focused on food recognition and smarter suggestions through a locally running LLM workflow.',
     details:
-      'This project combines a React Native frontend with a Spring Boot backend and explores local inference for food recognition, recommendations, and privacy-conscious AI features.',
+      'Built with React Native and Spring Boot, with local inference being explored for food recognition, recommendations, and privacy-conscious AI features.',
     stack: ['React Native', 'Spring Boot', 'Local LLM', 'Health-tech', 'Self-hosted'],
     hosting: 'Self-hosted on personal laptop',
     selfHosted: true,
@@ -30,9 +30,9 @@ export const projects = [
     slug: 'salesforce-budget-tracker',
     status: 'Completed',
     description:
-      'A budget tracking solution implemented fully inside the Salesforce ecosystem to manage financial records, reporting, and visibility.',
+      'A budget tracking solution implemented fully inside the Salesforce ecosystem for financial records, reporting, and visibility.',
     details:
-      'The solution demonstrates end-to-end Salesforce administration and development with custom objects, tailored fields, reports, and dashboards built to support practical budget workflows.',
+      'Implemented with end-to-end Salesforce administration and development using custom objects, tailored fields, reports, and dashboards for practical budget workflows.',
     stack: ['Salesforce', 'Apex', 'Admin Configuration', 'Reports', 'Dashboards'],
     hosting: 'Salesforce org',
     selfHosted: false,
